@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #1a0f0a;
+    color: white;
+}
+header {
+    background-color: rgb(42, 2, 6);
+    color: aliceblue;
+    padding: 15px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+nav ul li {
+    margin-left: 35px;
+}
+nav ul li a {
+    color: rgba(241, 234, 234, 0.9);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+nav ul li a:hover {
+    color: #f3a973;
+}
+nav ul li a.active {
+    color: white;
+    background-color: rgb(78, 41, 41);
+    padding: 8px 18px;
+    border-radius: 20px;
+}
+.hero {
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)), url("cafe.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    padding-right: 8%;
+}
+.content {
+    width: 50%;
+    text-align: right;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); 
+}
+.content h1 {
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #f3a973;
+}
+.content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #f1eae1;
+}
+.content button {
+    margin-top: 15px;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #f3a973;
+    color: #2a0206;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.content button:hover {
+    background-color: #e0925c;
+    transform: scale(1.05);
+}
+.menu {
+    background-color: rgb(124, 77, 50);
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.menu h2 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #1a0f0a;
+    margin-bottom: 20px;
+}
+.menu p {
+    font-size: 20px;
+    color: #f5eedc;
+    margin-bottom: 40px;
+}
+.menu-container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.menu-card {
+    background-color: rgba(42, 2, 6, 0.4); 
+    border-radius: 12px;
+    padding: 20px;
+    width: 320px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+.menu-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.menu-card h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #f3a973;
+}
+.menu-card p {
+    font-size: 15px;
+    color: #ddd;
+    margin-bottom: 15px;
+}
+.menu-card span {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    display: block;
+}
+.contact {
+    background-color: rgba(61, 41, 41, 0.95);
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.contact h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #f3a973;
+}
+.contact-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 12px;
+}
+.contact-box p {
+    font-size: 20px;
+    color: #f1eae1;
+}
+footer {
+    text-align: center;
+    background-color: #2a0206;
+    color: #aaa;
+    padding: 20px;
+    font-size: 15px;
+}
